@@ -9,6 +9,6 @@
 | 짧은 주소 | 가는 곳 | 쓰는 곳 |
 |---|---|---|
 | raraclass.github.io | 자사몰 첫 화면 | — |
-| raraclass.github.io/marie | 마리 앙투아네트 역사탐험대 미취학·초등 목록 | 인스타 '프랑스혁명' 자동 DM |
+| raraclass.github.io/marie | 마리 앙투아네트 역사탐험대 미취학·초등 목록 | 아직 안 씀 ('프랑스혁명' DM용으로 만듦) |
 | raraclass.github.io/marie/t | 같은 목록 (UTM만 다름) | 인스타 '왕비' 자동 DM |
 | raraclass.github.io/marie/seats | 티켓링크 현장 잔여 표 | 인스타 '왕비' 자동 DM |
