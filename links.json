@@ -1,0 +1,26 @@
+{
+  "": {
+    "to": "https://www.raraclass.com/",
+    "title": "라라클래스",
+    "desc": "",
+    "note": "맨 앞 주소는 자사몰로 보낸다"
+  },
+  "marie": {
+    "to": "https://www.raraclass.com/bundle/bundleList?searchKeyword=%EC%95%99%ED%88%AC%EC%95%84%EB%84%A4%ED%8A%B8&searchSelectOpt=popularity_desc&utm_source=instagram&utm_medium=dm&utm_campaign=marieantoinette",
+    "title": "라라클래스 마리 앙투아네트 역사탐험대",
+    "desc": "미취학반과 초등반을 한 화면에서 보고 신청할 수 있어요",
+    "note": "인스타 '프랑스혁명' 자동 DM 전용 (UTM instagram/dm/marieantoinette). 2027-01-01"
+  },
+  "marie/t": {
+    "to": "https://www.raraclass.com/bundle/bundleList?searchKeyword=%EC%95%99%ED%88%AC%EC%95%84%EB%84%A4%ED%8A%B8&searchSelectOpt=popularity_desc&utm_source=instagram&utm_medium=dm&utm_campaign=marieantoinette_ticket",
+    "title": "라라클래스 마리 앙투아네트 역사탐험대",
+    "desc": "미취학반과 초등반을 한 화면에서 보고 신청할 수 있어요",
+    "note": "인스타 '왕비' 자동 DM 전용 (UTM instagram/dm/marieantoinette_ticket). 2027-01-01"
+  },
+  "marie/seats": {
+    "to": "https://www.ticketlink.co.kr/ids/main?productIdEnc=%2BLuc%2Bzlf8OZgQMyeoBMmxQ%3D%3D&auto=true&productDate=",
+    "title": "마리 앙투아네트 스타일 현장 잔여 표",
+    "desc": "오늘 현장에서 살 수 있는 표가 얼마나 남았는지 티켓링크에서 확인해요",
+    "note": "인스타 '왕비' 자동 DM의 티켓링크 잔여 표 화면. 전시 끝나면(2027-03-31) 정리. 2027-01-01"
+  }
+}
